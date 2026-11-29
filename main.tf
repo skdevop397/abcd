@@ -21,3 +21,7 @@ resource "azurerm_resource_group" "name1673" {
   name = "rg-ouytr"
   location = "centralindia"
 }
+resource "azurerm_resource_group" "aert" {
+  name = "rg-esft"
+  location = "centralindia"
+}
