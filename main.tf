@@ -16,3 +16,8 @@ resource "azurerm_resource_group" "name123" {
   name = "rg-er"
   location = "centralindia"
 }
+
+resource "azurerm_resource_group" "name1673" {
+  name = "rg-ouytr"
+  location = "centralindia"
+}
